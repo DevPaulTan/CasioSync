@@ -1,5 +1,13 @@
 # CasioSync (RG35XX Plus)
 
+## ⬇️ Download
+
+**[Click here for the latest version](https://github.com/DevPaulTan/CasioSync/releases/latest)**, then under **Assets** click `CasioSync-vX.X.X.zip` to download it.
+
+1. Unzip it. Inside is an `APPS` folder.
+2. Copy everything inside `APPS` into `Roms/APPS` on your SD card.
+3. Start the app from **App Center** on your device.
+
 Sends the Japanese **JJY** time signal through the handheld's speaker or
 headphone jack, so a radio-controlled ("wave ceptor"-type) clock can set itself
 where JJY can't be received. Native replacement for the web app
